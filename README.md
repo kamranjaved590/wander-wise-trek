@@ -25,7 +25,7 @@ npm run dev
 
 ## Screenshots
 
-> TODO: Add 2–3 real screenshots here (home/dashboard, main feature, mobile view) before featuring this project.
+![Travel Wanderly landing page preview](docs/screenshots/preview.jpg)
 
 ## Author
 
